@@ -4,8 +4,8 @@ import (
 	"context"
 	"os"
 
-	"github.com/toporoff/aeris-ledger/foundation/logger"
-	"github.com/toporoff/aeris-ledger/foundation/otel"
+	"github.com/toporoff/go-ledger-core/foundation/logger"
+	"github.com/toporoff/go-ledger-core/foundation/otel"
 )
 
 // tag is set at compile time via -ldflags.
